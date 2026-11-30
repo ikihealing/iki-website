@@ -489,3 +489,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `ba-bau-3-thang-giua-nen-an-gi-hero.jpg` | [7214373](https://pixabay.com/photos/pregnancy-heart-woman-pregnant-7214373/) | Robster_91 |
 | `ba-bau-3-thang-cuoi-nen-an-gi-hero.jpg` | [7605003](https://pixabay.com/photos/infant-pregnant-woman-motherhood-7605003/) | FotofreaksKL |
 | `tieu-duong-thai-ky-nen-an-gi-hero.jpg` | [8676690](https://pixabay.com/photos/woman-pregnant-belly-love-mother-8676690/) | Jupilu |
+| `nguoi-tieu-duong-an-toi-gi-hero.jpg` | [8274421](https://pixabay.com/photos/salad-food-meal-dish-healthy-8274421/) | TheDesignLady87 |
