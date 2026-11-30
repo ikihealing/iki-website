@@ -27,7 +27,8 @@
       ".iki-hoptac:after{display:none!important}.site-header .iki-hoptac{margin-left:16px}" +
       "@media(max-width:960px){.hdr .iki-hoptac{margin-left:auto}.hdr .menubtn{margin-left:0}}" +
       "@media(max-width:1180px){.sitehead .iki-hoptac{order:1;margin-left:auto}.sitehead .menubtn{order:2;margin-left:0!important}}" +
-      "@media(max-width:560px){.iki-hoptac{min-height:36px;padding:6px 10px;font-size:13px}.iki-hoptac svg{display:none}}";
+      "@media(max-width:560px){.iki-hoptac{min-height:36px;padding:6px 10px;font-size:13px}.iki-hoptac svg{display:none}}" +
+      "@media(max-width:420px){.hdr .wrap{gap:8px}.hdr .brand{gap:8px}.hdr .iki-hoptac{padding:6px 8px;font-size:12px}.hdr .lang>summary{padding:8px}.hdr .lang>summary svg{display:none}}";
     document.head.appendChild(s);
   }
 
