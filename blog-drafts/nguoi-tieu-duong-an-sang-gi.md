@@ -191,7 +191,7 @@ Nhiều người đã sửa xong đĩa ăn nhưng vẫn uống cốc cà phê s�
 
 - **Nước lọc** vẫn là lựa chọn số một. Một cốc nước ấm khi vừa thức dậy là thói quen dễ giữ.
 - **Cà phê và trà** uống không đường hoặc rất ít đường. Cà phê sữa đặc nên đổi sang cà phê đen hoặc cà phê với một ít sữa tươi không đường.
-- **Trà thảo mộc không đường** là lựa chọn ấm áp cho người không quen uống nước lọc. Một tách [Trà Tuệ Minh](https://tra.ikihealing.com) pha từ túi lọc, uống nóng, không thêm đường là cách để có thêm một đồ uống buổi sáng ngoài nước lọc.
+- **Trà thảo mộc không đường** là lựa chọn ấm áp cho người không quen uống nước lọc. Một tách trà thảo mộc túi lọc pha nóng, không thêm đường là cách để có thêm một đồ uống buổi sáng ngoài nước lọc.
 - **Nước ép trái cây**: dù tự ép tại nhà vẫn mất phần lớn chất xơ và dễ uống nhiều. Ăn nguyên quả thì hợp hơn.
 - **Sữa**: chọn loại không đường; sữa đặc, sữa có đường, trà sữa để dành cho dịp hiếm hoi.
 
