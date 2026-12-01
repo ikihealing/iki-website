@@ -46,7 +46,7 @@ const urlCua = (c) => `${GOC}${NHOM}/${c.slug}.html`;
 
 /** Kiểm thương hiệu: gọi IKIHEALING, không IKI trơn / Học Viện (DNA v3.0). */
 function loiThuongHieu(c) {
-  const s = [c.tieu_de, c.mo_ta, c.nhan_vat, c.truoc, c.cach_dung, c.sau, c.tran_tro, c.cam_nhan, c.trich_dan, ...(c.hoi_dap || []).flatMap((x) => [x.hoi, x.dap])].join(" ");
+  const s = [c.tieu_de, c.mo_ta, c.nhan_vat, c.truoc, c.cach_dung, c.sau, c.tran_tro, c.cam_nhan, c.trich_dan, ...(c.hoi_dap || []).flatMap((x) => [x.hoi, x.dap]), ...(c.bai_viet || []).flatMap((x) => [x.h, x.p])].join(" ");
   const m = s.match(/(?<![\p{L}])IKI(?!HEALING)(?![\p{L}])|Học Viện|Ngộ Đức Vương/u);
   return m ? [m[0]] : [];
 }
@@ -92,6 +92,8 @@ function dungTrang(khuon, c, truoc, sau) {
     + `<div class="cc-prod">Sản phẩm khách dùng: <a href="${SP[sp]}">${esc(sp)}</a></div></section>`
     + (c.tran_tro ? `<h2 class="s">Trăn trở thật</h2><p>${esc(c.tran_tro)}</p>` : "")
     + (c.cam_nhan ? `<h2 class="s">Cảm nhận khi dùng</h2><p>${esc(c.cam_nhan)}</p>` : "")
+    // Bài blog chuyên sâu (ops-hub bai_viet, CEO 01/12/2026) — mỗi mục một h2 + đoạn văn.
+    + (c.bai_viet || []).map((x) => `<h2 class="s">${esc(x.h)}</h2>${String(x.p).split(/\n{2,}/).map((d) => `<p>${esc(d)}</p>`).join("")}`).join("")
     + (c.trich_dan ? `<h2 class="s">Lời khách hàng</h2><figure class="cc-q"><blockquote>${esc(c.trich_dan)}</blockquote><figcaption>— ${esc(String(c.nhan_vat || "").split(",")[0])}</figcaption></figure>` : "")
     + (c.hoi_dap?.length ? `<h2 class="s">Hỏi nhanh</h2>${c.hoi_dap.map((x) => `<div class="cc-faq"><h3>${esc(x.hoi)}</h3><p>${esc(x.dap)}</p></div>`).join("")}` : "")
     + `<p class="cc-disc">${MIEN_TRU}</p><nav class="cc-nav" aria-label="Câu chuyện khác">${nav}</nav>`
@@ -164,7 +166,7 @@ const tho = await layDanhSach();
 const ds = [];
 for (const c of tho) {
   if (!c?.slug || !/^[a-z0-9-]{3,80}$/.test(c.slug) || !c.tieu_de || !c.truoc || !c.sau) { console.warn(`! bỏ bản thiếu trường: ${c?.slug}`); continue; }
-  const vp = [...lintCamNhan({ name: c.nhan_vat, text: [c.tieu_de, c.mo_ta, c.truoc, c.cach_dung, c.sau, c.tran_tro, c.cam_nhan, c.trich_dan, ...(c.hoi_dap || []).flatMap((x) => [x.hoi, x.dap])].join(" \n ") }).map((v) => `${v.nhom}: ${v.tu}`), ...loiThuongHieu(c)];
+  const vp = [...lintCamNhan({ name: c.nhan_vat, text: [c.tieu_de, c.mo_ta, c.truoc, c.cach_dung, c.sau, c.tran_tro, c.cam_nhan, c.trich_dan, ...(c.hoi_dap || []).flatMap((x) => [x.hoi, x.dap]), ...(c.bai_viet || []).flatMap((x) => [x.h, x.p])].join(" \n ") }).map((v) => `${v.nhom}: ${v.tu}`), ...loiThuongHieu(c)];
   if (vp.length) { console.warn(`! bỏ "${c.slug}" — dính: ${vp.join("; ")}`); continue; }
   ds.push(c);
 }
