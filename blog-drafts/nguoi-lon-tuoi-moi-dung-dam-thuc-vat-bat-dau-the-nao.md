@@ -67,12 +67,12 @@ Chọn được sản phẩm là bước đầu. Giúp bố mẹ đưa nó vào 
 
 Ở tuổi nào, một chế độ ăn đa dạng và cân đối cũng đáng được quan tâm. Với ông bà, anh chị có thể chọn thêm những nguồn dinh dưỡng tiện dùng, hợp khẩu vị và hợp nếp sinh hoạt của gia đình.
 
-TRUE VEGAN PROTEIN PRO là thực phẩm bổ sung dạng bột đạm thực vật, nguồn đạm từ đậu Hà Lan. Mỗi gói cho khoảng 6,6 g đạm. Nhãn sản phẩm ghi bốn công dụng:
+TRUE VEGAN PROTEIN PRO là thực phẩm bổ sung dạng bột đạm thực vật. Mỗi gói cho khoảng 6,6 g đạm. Trong mỗi cốc đạm ông bà uống có:
 
-- Giúp cung cấp năng lượng.
-- Giúp cơ thể hình thành hệ xương vững chắc.
-- Bổ sung các khoáng chất.
-- Hỗ trợ sự phát triển của não bộ.
+- Protein từ đậu Hà Lan giúp cung cấp năng lượng.
+- Calci và phospho giúp cơ thể hình thành hệ xương vững chắc.
+- Calci, phospho và kẽm giúp bổ sung các khoáng chất.
+- DHA hỗ trợ sự phát triển của não bộ.
 
 Mỗi hộp có 22 gói, mỗi gói 22 g. Đóng gói riêng nên ông bà pha rất tiện, không cần cân đong, lại dễ mang theo khi đi chơi hay về thăm con cháu.
 
