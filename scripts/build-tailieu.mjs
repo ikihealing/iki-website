@@ -53,6 +53,18 @@ const DOCS = [
       "Nền tảng để chăm sóc sức khoẻ chủ động",
     ],
   },
+  {
+    slug: "an-uong-can-bang-am-duong",
+    title: "Ăn uống cân bằng Âm Dương",
+    tag: "Cẩm nang quà tặng · PDF miễn phí",
+    desc: "Cẩm nang giúp cả nhà hiểu Âm Dương trong bữa ăn: món nào thiên Âm, món nào thiên Dương, nấu sao cho cân bằng và vừa với cơ thể mình. IKIHEALING biên soạn cùng thầy Ngô Đức Vượng.",
+    file: "/ebook/an-uong-can-bang-am-duong.pdf",
+    benefits: [
+      "5 cách nhận biết món ăn Âm hay Dương",
+      "Tự kiểm tra cơ thể bạn đang thiên Âm hay Dương",
+      "8 món dễ nấu tại nhà và thực đơn mẫu 3 ngày",
+    ],
+  },
 ];
 
 function head(title, desc, canonical) {
