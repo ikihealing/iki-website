@@ -15,6 +15,7 @@
 .fd .body h3{font-size:20px;line-height:1.35;margin:28px 0 8px;color:var(--plum)}
 .fd .body ul,.fd .body ol{padding-left:22px}
 .fd .body li{margin:6px 0}
+.fd .body figure{margin:24px 0}.fd .body figure img{display:block;width:100%;height:auto;border:1px solid #e3e3e3;border-radius:6px}.fd .body figcaption{font-size:14px;line-height:1.5;color:#6b6b6b;margin-top:8px}.fd .body .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start;margin:24px 0}.fd .body .duo figure{margin:0}
 .fd .body a{color:var(--rose);text-decoration:underline}
 .fd .note{border-left:3px solid var(--rose);padding:12px 18px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--rose);border-radius:6px;font-size:15px}
 .fd .authors{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:36px 0}
@@ -55,7 +56,7 @@
 <p>私は、AIを使ってヘルス＆ビューティー分野のD2C事業を運営しており、そのシステムも自ら設計しています。HOPE CORP（HOPE SERVICE CORPORATION）の創業者、取締役会長、CEO兼COOであり、ブランド「IKIHEALING Beauty &amp; Wellness」を通じて、ベトナムの女性とご家族に、内側からの健康と美しさのケアをお届けしています。同時に、自社のChief AI Officerも務めています。当社にとってAIは事業の脇にある実験ではなく、顧客対応、コンテンツ、レポート、リスク管理といった日々の業務の中にあります。もともとソフトウェアエンジニアで、日系企業に12年以上在籍しましたので、プロセスの規律と、検証済みの数字で語ることが身についています。</p>
 <h2>実在する事業での根拠</h2>
 <p>以下はHOPE CORP自身の数字です。突合済みであり、見栄えのために丸めたものではありません。</p>
-<ul><li>チームは12名（常勤9名）で、CRMと連携した3層のAIシステムと共に働いています。業務の60%超を自動化しています。</li><li>2026年3月から9月の有料顧客は1,294名。新規顧客の40.5%が再購入し、リピート顧客が売上の約66%を生み出しています。</li><li>粗利率は約60〜65%。2026年の最初の9か月の純売上は約35.7億ドン（約13.7万米ドル）、年換算で約17万米ドルです。広告費は売上の約1%にとどまります。</li><li>コミュニティはフォロワー約24万人、Zaloメンバー約9,700人。IKIHEALINGアカデミーには400本以上のレッスンがあり、アプリ「IKIHEALING Beauty &amp; Wellness」はApp Storeで公開済みです。</li><li>顧客対応：2026年10月10日までの30日間で、返信時間の中央値は1分、メッセージの80%に15分以内に返信しました。</li><li>AIの品質は、毎週日曜日に4つの自動テストセットで採点しています。2026年10月10日の結果は20/22、16/16、15/15、12/13です。</li><li>2026年10月、HOPE CORPはAnthropicのClaude Startupsプログラムのメンバーになりました。</li></ul>
+<ul><li>チームは12名（常勤9名）で、CRMと連携した3層のAIシステムと共に働いています。業務の60%超を自動化しています。</li><li>2026年3月から9月の有料顧客は1,294名。新規顧客の40.5%が再購入し、リピート顧客が売上の約66%を生み出しています。</li><li>粗利率は約60〜65%。2026年の最初の9か月の純売上は約35.7億ドン（約13.7万米ドル）、年換算で約17万米ドルです。広告費は売上の約1%にとどまります。</li><li>コミュニティはフォロワー約24万人、Zaloメンバー約9,700人。IKIHEALINGブログには400本以上の記事があり、アプリ「IKIHEALING Beauty &amp; Wellness」はApp Storeで公開済みです。</li><li>顧客対応：2026年10月10日までの30日間で、返信時間の中央値は1分、メッセージの80%に15分以内に返信しました。</li><li>AIの品質は、毎週日曜日に4つの自動テストセットで採点しています。2026年10月10日の結果は20/22、16/16、15/15、12/13です。</li><li>2026年10月、HOPE CORPはAnthropicのClaude Startupsプログラムのメンバーになりました。</li></ul>
 <p>管理面では、AIが下書きを作成し、人が承認して初めて送信されます。システムには送金の権限がありません。広告の自動運用は初期設定でオフで、1日あたり100万ドンの上限を設けています。</p>
 <h2>私が構築してきた考え方</h2>
 <h3>AIは広く読み、狭く書く</h3>
@@ -69,7 +70,7 @@
 <h3>突合済みの数字のみ公表し、すべての資料で同じ数字を使う</h3>
 <p>社外に出る数字はすべて元データと照合し、投資家、パートナー、各種申請書で同じ一組の数字を使います。説明が必要な大きな数字より、小さくても確かな数字を選びます。この原則についての記事：<a href="/ja/founders/chi-cong-bo-so-da-doi-soat.html">突合済みの数字だけを公表する</a>。</p>
 <h3>コードで書かれた法的ガードレール</h3>
-<p>IKIHEALINGは栄養補助食品です。お客様への表現に関するルールをコンテンツ検査システムに組み込み、文書上の注意喚起に頼らず、AIが誤って一線を越えられないようにしています。</p>
+<p>IKIは栄養補助食品です。お客様への表現に関するルールをコンテンツ検査システムに組み込み、文書上の注意喚起に頼らず、AIが誤って一線を越えられないようにしています。</p>
 <h2>これまでの歩み</h2>
 <ul><li>日本・熊本：崇城大学で情報科学（ソフトウェア工学）を学びました。毎年奨学金を受け、卒業論文は優秀と評価され、150名超の学科で唯一のベトナム人学生でした。学生時代は、コンビニの夜勤、自動車部品工場、マクドナルド、飲食店、ベトナム語の講師、通訳など、さまざまな仕事をしました。</li><li>日系企業で12年以上（FPT Software Japan、Scuti Japan）：7年以上ブリッジSE（BrSE）を務め、その後は営業マネージャーを担当しました。</li><li>現在、経済法の修士課程に在学中です。</li><li>2023年8月23日：HOPE CORPを設立し、ブランド「IKIHEALING Beauty &amp; Wellness」を立ち上げました。</li><li>2026年：12名のチームが3層のAIシステムと共に運営。10月にClaude Startupsのメンバーとなり、現在プレシードラウンドの資金調達中です。</li></ul>
 <h2>お話しできるテーマ</h2>
