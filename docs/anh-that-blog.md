@@ -491,3 +491,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `tieu-duong-thai-ky-nen-an-gi-hero.jpg` | [8676690](https://pixabay.com/photos/woman-pregnant-belly-love-mother-8676690/) | Jupilu |
 | `nguoi-tieu-duong-an-toi-gi-hero.jpg` | [8274421](https://pixabay.com/photos/salad-food-meal-dish-healthy-8274421/) | TheDesignLady87 |
 | `me-bim-cham-con-roi-cham-minh-hero.jpg` | [2123710](https://pixabay.com/photos/cup-a-book-breakfast-read-plan-2123710/) | congerdesign |
+| `sau-khi-cai-sua-cho-con-nhin-lai-nep-an-cua-me-hero.jpg` | [1307604](https://pixabay.com/photos/meal-asparagus-dish-food-1307604/) | RitaE |
