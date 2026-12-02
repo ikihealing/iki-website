@@ -6,7 +6,7 @@ export const APP_DESCRIPTION = "Ứng dụng IKIHEALING Beauty & Wellness đang 
 // Kênh chính thức đã xác minh còn sống 02/12/2026. Đây là tín hiệu sameAs giúp Google và các
 // trợ lý AI gộp đúng một thực thể IKIHEALING thay vì nhiều hồ sơ rời. Chỉ thêm kênh đã kiểm tận nơi.
 export const BRAND_LINKS = [
-  "https://www.facebook.com/profile.php?id=61572357961785",
+  "https://www.facebook.com/ikihealing.official",
   "https://www.youtube.com/@ikihealingvn",
   "https://www.youtube.com/@ikiwellnessvn",
   "https://www.tiktok.com/@ikihealing",
