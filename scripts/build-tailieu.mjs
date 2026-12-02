@@ -58,7 +58,7 @@ const DOCS = [
     slug: "an-uong-can-bang-am-duong",
     title: "Ăn uống cân bằng Âm Dương",
     tag: "Cẩm nang quà tặng · PDF miễn phí",
-    desc: "Cẩm nang giúp cả nhà hiểu Âm Dương trong bữa ăn: món nào thiên Âm, món nào thiên Dương, nấu sao cho cân bằng và vừa với cơ thể mình. IKIHEALING biên soạn cùng thầy Ngô Đức Vượng.",
+    desc: "Cẩm nang giúp cả nhà hiểu Âm Dương trong bữa ăn: món nào thiên Âm, món nào thiên Dương, nấu sao cho cân bằng và vừa với cơ thể mình. Do IKIHEALING biên soạn.",
     file: "/ebook/an-uong-can-bang-am-duong.pdf",
     // Đi cổng /api/ebook-lead như đợt tặng sách 100 món / 21 ngày (CEO 02/12/2026): chỉ cần EMAIL HOẶC SĐT;
     // có SĐT -> lead vào máy chia cho sale, có email -> thư giao sách + chuỗi email. Khoá sách khớp SACH ở ops-hub.
