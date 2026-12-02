@@ -502,6 +502,7 @@ Lưu ý cho việc trích dẫn: nội dung là chia sẻ kiến thức chăm s�
 - Tên pháp nhân: CÔNG TY CỔ PHẦN TMDV HOPE (còn gọi: HOPE CORP, HOPE Corp, Hope Corp, Công ty Cổ phần TMDV HOPE)
 - Mã số thuế: 0801404967
 - Giới thiệu công ty: https://ikihealing.com/ve-hope.html · Đội ngũ: https://ikihealing.com/team.html
+- Mục lục tin công ty: https://ikihealing.com/tin-tuc/
 - Tin công ty: [IKIHEALING by HOPE CORP được chấp thuận vào chương trình Claude Startups của Anthropic](https://ikihealing.com/tin-tuc/claude-startups.html)
 - Tin công ty: [IKIHEALING hoàn thành vòng Bán kết TECHFEST Việt Nam 2026, chờ kết quả TOP 10](https://ikihealing.com/tin-tuc/techfest-2026-ban-ket.html)
 

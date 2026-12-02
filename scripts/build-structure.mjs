@@ -629,6 +629,7 @@ function buildLlms(plan) {
   // Bỏ hẳn thì mảng tin công ty biến mất khỏi tầm nhìn của trợ lý AI.
   try {
     const thuMucTin = path.join(ROOT, "tin-tuc");
+    if (fs.existsSync(path.join(thuMucTin, "index.html"))) L.push(`- Mục lục tin công ty: ${SITE}/tin-tuc/`);
     const tin = fs.readdirSync(thuMucTin).filter((f) => f.endsWith(".html") && f !== "index.html").sort();
     for (const f of tin) {
       const tieuDe = (fs.readFileSync(path.join(thuMucTin, f), "utf8").match(/<title>([^<]*)<\/title>/) || [])[1];
