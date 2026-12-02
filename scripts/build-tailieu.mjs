@@ -22,6 +22,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://ikihealing.com";
 const FORM_ACTION = "https://hope-ops-hub.vercel.app/api/blog-lead";
+const EBOOK_ACTION = "https://hope-ops-hub.vercel.app/api/ebook-lead";
 const AW_LEAD = "AW-18332022859/NzdQCOH0m9YcEMvwsaVE"; // nhãn chuyển đổi "Lead" (khớp cam-on.html)
 
 const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -59,6 +60,9 @@ const DOCS = [
     tag: "Cẩm nang quà tặng · PDF miễn phí",
     desc: "Cẩm nang giúp cả nhà hiểu Âm Dương trong bữa ăn: món nào thiên Âm, món nào thiên Dương, nấu sao cho cân bằng và vừa với cơ thể mình. IKIHEALING biên soạn cùng thầy Ngô Đức Vượng.",
     file: "/ebook/an-uong-can-bang-am-duong.pdf",
+    // Đi cổng /api/ebook-lead như đợt tặng sách 100 món / 21 ngày (CEO 02/12/2026): chỉ cần EMAIL HOẶC SĐT;
+    // có SĐT -> lead vào máy chia cho sale, có email -> thư giao sách + chuỗi email. Khoá sách khớp SACH ở ops-hub.
+    ebook: "amduong",
     benefits: [
       "5 cách nhận biết món ăn Âm hay Dương",
       "Tự kiểm tra cơ thể bạn đang thiên Âm hay Dương",
@@ -121,7 +125,8 @@ function head(title, desc, canonical) {
     .tl-benefits{list-style:none;margin:0 0 20px;padding:0;display:flex;flex-direction:column;gap:8px}
     .tl-benefits li{color:rgba(255,255,255,.9);font-size:.95rem;padding-left:26px;position:relative}
     .tl-benefits li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border-radius:50%;background:var(--iki-gradient,#094938)}
-    .tl-form input[type=email],.tl-form input[type=tel]{display:block;width:100%;border:none;border-radius:12px;padding:14px 16px;font-size:1rem;font-family:inherit;margin-bottom:10px}
+    .tl-hint{color:rgba(255,255,255,.75);font-size:.82rem;margin:-2px 0 12px}
+    .tl-form input[type=text]:not([name=_honey]),.tl-form input[type=email],.tl-form input[type=tel]{display:block;width:100%;border:none;border-radius:12px;padding:14px 16px;font-size:1rem;font-family:inherit;margin-bottom:10px}
     .tl-form button{width:100%;border:none;border-radius:12px;padding:14px 24px;font-weight:700;font-size:1rem;color:#fff;background:var(--iki-gradient,#094938);cursor:pointer;font-family:inherit}
     .tl-form button:hover{opacity:.94} .tl-form button:disabled{opacity:.7;cursor:default}
     .iki-dy{margin:0 0 10px;text-align:left}
@@ -200,23 +205,31 @@ function docPage(d) {
   const script = `<script>(function(){
   var slug=${JSON.stringify(d.slug)}, file=${JSON.stringify(d.file)};
   var q=new URLSearchParams(location.search), s=(q.get('s')||'').trim();
-  var source='tailieu:'+slug+(s?(':'+s):'');
+  var EB=${JSON.stringify(d.ebook || "")};
+  var source=(EB?('ebook:'+EB):('tailieu:'+slug))+(s?(':'+s):'');
   var form=document.getElementById('dlForm'), ready=document.getElementById('dlReady'), msg=document.getElementById('dlMsg');
   function reveal(){ form.style.display='none'; ready.hidden=false; }
   function ikiDongY(box){box=(typeof box==='string')?document.querySelector(box):box;if(!box)return null;var vb=[],t=false;box.querySelectorAll('label').forEach(function(l){var c=l.querySelector('input[type=checkbox]');if(!c)return;if(c.id.indexOf('dyTin')===0)t=c.checked;vb.push((c.checked?'[x] ':'[ ] ')+(l.querySelector('span')||l).textContent.replace(/\\s+/g,' ').trim());});var cs=box.querySelector('.iki-dy-coso');if(cs)vb.push('[x] '+cs.textContent.replace(/\\s+/g,' ').trim());return {tinTuVan:t,vanBan:vb.join(' | '),phienBan:'v1-2026-09-04'};}
-  if(localStorage.getItem('iki_lead_ok')) reveal();
+  if(!EB&&localStorage.getItem('iki_lead_ok')) reveal();
   form.addEventListener('submit',function(e){
     e.preventDefault();
     if(form._honey&&form._honey.value.trim()) return;
-    var email=(form.email.value||'').trim();
-    if(!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(email)){ msg.textContent='Email chưa đúng, bạn kiểm tra lại giúp nhé.'; return; }
+    var email=(form.email.value||'').trim(), phone=(form.phone.value||'').trim();
+    if(EB){
+      if(!email&&!phone){ msg.textContent='Bạn để lại email hoặc số điện thoại để nhận sách nhé.'; return; }
+      if(email&&!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(email)){ msg.textContent='Email chưa đúng, bạn kiểm tra lại giúp nhé.'; return; }
+      if(phone&&!/^(\\+?84|0)(3|5|7|8|9)\\d{8}$/.test(phone.replace(/[\\s.-]/g,''))){ msg.textContent='Số điện thoại chưa đúng, bạn nhập số di động 10 chữ số nhé.'; return; }
+    } else if(!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(email)){ msg.textContent='Email chưa đúng, bạn kiểm tra lại giúp nhé.'; return; }
     var btn=form.querySelector('button'); btn.disabled=true; btn.textContent='Đang gửi...';
-    fetch(${JSON.stringify(FORM_ACTION)},{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,phone:(form.phone.value||'').trim(),source:source,dongY:ikiDongY(form),_honey:''})})
+    var body=EB?{ten:(form.ten?form.ten.value:'').trim(),email:email,sdt:phone,source:source,dongY:ikiDongY(form),_honey:''}
+               :{email:email,phone:phone,source:source,dongY:ikiDongY(form),_honey:''};
+    fetch(EB?${JSON.stringify(EBOOK_ACTION)}:${JSON.stringify(FORM_ACTION)},{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
     .then(function(r){return r.json();}).then(function(dd){
       if(dd&&dd.ok){ try{localStorage.setItem('iki_lead_ok','1');}catch(e){}
+        if(dd.link){ var a=ready.querySelector('a'); if(a) a.href=dd.link; }
         try{if(typeof gtag==='function'){gtag('event','generate_lead',{event_category:'tai-lieu',event_label:slug});gtag('event','conversion',{send_to:${JSON.stringify(AW_LEAD)},value:1.0,currency:'VND',transaction_id:''});}}catch(e){}
         reveal();
-      } else { btn.disabled=false; btn.textContent='Nhận tài liệu →'; msg.textContent='Có lỗi nhỏ, bạn thử lại giúp nhé.'; }
+      } else { btn.disabled=false; btn.textContent='Nhận tài liệu →'; msg.textContent=(dd&&dd.error)||'Có lỗi nhỏ, bạn thử lại giúp nhé.'; }
     }).catch(function(){ btn.disabled=false; btn.textContent='Nhận tài liệu →'; msg.textContent='Mạng chậm, bạn thử lại giúp nhé.'; });
   });
 })();</script>`;
@@ -231,8 +244,11 @@ function docPage(d) {
     <ul class="tl-benefits">${benefits}</ul>
     <form id="dlForm" class="tl-form" novalidate>
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
-      <input type="email" name="email" placeholder="Email của bạn..." required aria-label="Email" />
-      <input type="tel" name="phone" placeholder="Số điện thoại (không bắt buộc — để được tư vấn thêm)" aria-label="Số điện thoại" />
+      ${d.ebook ? `<input type="text" name="ten" placeholder="Tên của bạn" aria-label="Tên" autocomplete="name" />
+      <input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" />
+      <input type="tel" name="phone" placeholder="Số điện thoại" aria-label="Số điện thoại" autocomplete="tel" />
+      <p class="tl-hint">Chỉ cần email hoặc số điện thoại, một trong hai là nhận được sách.</p>` : `<input type="email" name="email" placeholder="Email của bạn..." required aria-label="Email" />
+      <input type="tel" name="phone" placeholder="Số điện thoại (không bắt buộc — để được tư vấn thêm)" aria-label="Số điện thoại" />`}
       <div class="iki-dy">
         <label><input type="checkbox" id="dyTin" /><span>Tôi muốn nhận thêm bài viết, thực đơn và ưu đãi từ IKIHEALING qua email/Zalo. Có thể ngừng bất cứ lúc nào.</span></label>
         <p class="iki-dy-coso">Khi bấm gửi, bạn đồng ý để IKIHEALING (Công ty CP TMDV HOPE) dùng email/số điện thoại để gửi tài liệu và tư vấn thêm theo <a href="https://ikihealing.com/chinh-sach-bao-mat.html" target="_blank" rel="noopener">Chính sách dữ liệu</a>.</p>
