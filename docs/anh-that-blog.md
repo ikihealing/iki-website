@@ -494,3 +494,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `sau-khi-cai-sua-cho-con-nhin-lai-nep-an-cua-me-hero.jpg` | [1307604](https://pixabay.com/photos/meal-asparagus-dish-food-1307604/) | RitaE |
 | `bua-sang-cho-ca-nha-ma-me-khong-bi-bo-sot-hero.jpg` | [1437353](https://pixabay.com/photos/children-breakfast-family-meal-1437353/) | heikeschuchert |
 | `bot-dam-thuc-vat-trong-bua-sang-cua-me-bim-hero.jpg` | [1869599](https://pixabay.com/photos/coffee-cup-cookies-mug-coffee-cup-1869599/) | Pexels |
+| `got-chan-nut-ne-mua-dong-hero.jpg` | [932346](https://pixabay.com/photos/christmas-wallpaper-feet-socks-932346/) | tookapic |
