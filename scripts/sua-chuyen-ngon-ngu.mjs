@@ -136,8 +136,8 @@ const vaBanCss = (html) => html.includes('class="nav-lang"')
  * CHUẨN và áp cho mọi trang, nhận diện theo ĐÍCH ĐẾN chứ không theo chữ (chữ đang sai mới phải sửa).
  */
 const NHAN_MENU = {
-  en: { "/": "Home", "index.html": "Home", "hoc-vien.html": "Academy", "/blog/": "Blog", "cong-dong.html": "Community", "/shop/": "Products", "san-pham.html": "Products", "app.html": "App", "ve-hope.html": "About HOPE CORP" },
-  ja: { "/": "ホーム", "index.html": "ホーム", "hoc-vien.html": "アカデミー", "/blog/": "Blog", "cong-dong.html": "コミュニティ", "/shop/": "商品", "san-pham.html": "商品", "app.html": "アプリ", "ve-hope.html": "HOPE CORPについて" },
+  en: { "/": "Home", "index.html": "Home", "/blog/": "Blog", "cong-dong.html": "Community", "/shop/": "Products", "san-pham.html": "Products", "app.html": "App", "ve-hope.html": "About HOPE CORP" },
+  ja: { "/": "ホーム", "index.html": "ホーム", "/blog/": "Blog", "cong-dong.html": "コミュニティ", "/shop/": "商品", "san-pham.html": "商品", "app.html": "アプリ", "ve-hope.html": "HOPE CORPについて" },
 };
 function chuanHoaMenu(html, ngon) {
   const bang = NHAN_MENU[ngon];

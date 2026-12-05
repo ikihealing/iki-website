@@ -3,7 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { BRAND_NAME, brandOrganization, LEGACY_APP_SLUGS, ARCHIVE_NOTE } from "./brand-profile.mjs";
+import { BRAND_NAME, brandOrganization, brandWebSite, LEGACY_APP_SLUGS, ARCHIVE_NOTE } from "./brand-profile.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const brandLink = '<a href="/ve-hope.html#dinh-vi-iki">IKIHEALING</a> — hệ sinh thái chăm sóc sức khỏe chủ động cho phụ nữ và gia đình.';
@@ -26,7 +26,9 @@ function updateSchema(value) {
   if (Array.isArray(value)) return value.map(updateSchema);
   if (!value || typeof value !== "object") return value;
   const result = Object.fromEntries(Object.entries(value).map(([k, v]) => [k, updateSchema(v)]));
-  if (result["@type"] === "Organization" && /^IKIHEALING(?: Healing)?(?: — by HOPE CORP)?$/.test(result.name || "")) {
+  // Tên chuẩn đã đổi thành "IKIHEALING Beauty & Wellness", nên mẫu cũ không còn nhận ra chính
+  // những bài script này từng sửa. Nhận cả tên mới để lần đồng bộ sau vẫn ăn vào toàn site.
+  if (result["@type"] === "Organization" && /^IKIHEALING(?: Healing)?(?: Beauty & Wellness)?(?: — by HOPE CORP)?$/.test(result.name || "")) {
     if (result.url?.replace(/\/$/, "") === "https://ikihealing.com") {
       Object.assign(result, brandOrganization());
       // The brand and its legal owner are separate entities.
@@ -82,6 +84,15 @@ for (const file of htmlFiles(root)) {
       if (!/(?:name|property)=["'](?:description|og:description|twitter:description)["']/.test(tag)) return tag;
       return tag.replace(/content="[^"]*"/, 'content="' + escape(copy[1]) + '"');
     });
+  }
+  // Ba trang chủ cần khối WebSite nối với Organization. Chèn tại đây thay vì sửa tay để lần
+  // đồng bộ sau vẫn tự bù nếu trang chủ được dựng lại.
+  const rel = path.relative(root, file).split(path.sep).join("/");
+  const langTrangChu = { "index.html": "vi", "en/index.html": "en", "ja/index.html": "ja" }[rel];
+  if (langTrangChu && !html.includes("#website")) {
+    const khoi = `<script type="application/ld+json">\n${JSON.stringify(brandWebSite(langTrangChu), null, 2)}\n</script>`;
+    if (!html.includes("</head>")) throw new Error(`Missing </head>: ${file}`);
+    html = html.replace("</head>", khoi + "</head>");
   }
   if (html !== before) { fs.writeFileSync(file, html); changed++; }
 }

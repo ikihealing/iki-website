@@ -11,7 +11,7 @@
  * Export buildStructure() + emailCta() cho build-article.mjs.
  */
 import fs from "fs";
-import { BRAND_NAME, BRAND_DESCRIPTION, BRAND_SCOPE, APP_DESCRIPTION, LEGACY_APP_SLUGS } from "./brand-profile.mjs";
+import { BRAND_NAME, BRAND_DESCRIPTION, BRAND_SCOPE, APP_DESCRIPTION, LEGACY_APP_SLUGS, BRAND_LINKS, HOPE_CORP } from "./brand-profile.mjs";
 import { blogHomeShell } from "./blog-home-shell.mjs";
 import { lintCamNhan } from "./lint-cam-nhan.mjs";
 import path from "path";
@@ -611,6 +611,31 @@ function buildLlms(plan) {
   }
   L.push(`- [Cửa hàng IKIHEALING](${SITE}/shop/): toàn bộ danh mục sản phẩm, giao toàn quốc.`);
   L.push("- Trang bán riêng: [Trà Thanh Hương](https://thanhhuongtra.ikihealing.com) · [True Vegan Protein](https://trueveganprotein.com)");
+  // Kênh chính thức: trợ lý AI đọc llms.txt để biết hồ sơ nào là thật. Thiếu mục này thì khi
+  // người dùng hỏi "kênh IKIHEALING ở đâu", máy đi lấy nguồn khác và dễ trỏ nhầm trang mạo danh
+  // hoặc trang đã bỏ. Lấy thẳng từ BRAND_LINKS để không lệch với schema sameAs.
+  L.push("", "## Kênh chính thức");
+  for (const u of BRAND_LINKS) {
+    const ten = u.includes("facebook") ? "Facebook" : u.includes("youtube.com/@ikihealingvn") ? "YouTube IKIHEALING"
+      : u.includes("youtube") ? "YouTube IKIHEALING – Sống Khỏe Mỗi Ngày" : u.includes("tiktok") ? "TikTok"
+      : u.includes("pinterest") ? "Pinterest" : u.includes("linkedin") ? "LinkedIn" : u.includes("shopee") ? "Shopee" : u;
+    L.push(`- ${ten}: ${u}`);
+  }
+  L.push("", "## Đơn vị sở hữu");
+  L.push(`- Tên pháp nhân: ${HOPE_CORP.name} (còn gọi: ${HOPE_CORP.alternateName.join(", ")})`);
+  L.push(`- Mã số thuế: ${HOPE_CORP.taxID}`);
+  L.push(`- Giới thiệu công ty: ${SITE}/ve-hope.html · Đội ngũ: ${SITE}/team.html`);
+  // Thư mục /tin-tuc/ chưa có trang mục lục (trả 404), nên liệt kê từng bài thay vì trỏ thư mục.
+  // Bỏ hẳn thì mảng tin công ty biến mất khỏi tầm nhìn của trợ lý AI.
+  try {
+    const thuMucTin = path.join(ROOT, "tin-tuc");
+    if (fs.existsSync(path.join(thuMucTin, "index.html"))) L.push(`- Mục lục tin công ty: ${SITE}/tin-tuc/`);
+    const tin = fs.readdirSync(thuMucTin).filter((f) => f.endsWith(".html") && f !== "index.html").sort();
+    for (const f of tin) {
+      const tieuDe = (fs.readFileSync(path.join(thuMucTin, f), "utf8").match(/<title>([^<]*)<\/title>/) || [])[1];
+      L.push(`- Tin công ty: [${(tieuDe || f).split("|")[0].trim()}](${SITE}/tin-tuc/${f})`);
+    }
+  } catch { /* chưa có thư mục tin thì bỏ qua */ }
   L.push("", "## Liên hệ");
   L.push("- Email: contact@ikihealing.com");
   L.push("- Điện thoại: 0987.931.551");
