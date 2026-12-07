@@ -496,3 +496,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `bot-dam-thuc-vat-trong-bua-sang-cua-me-bim-hero.jpg` | [1869599](https://pixabay.com/photos/coffee-cup-cookies-mug-coffee-cup-1869599/) | Pexels |
 | `got-chan-nut-ne-mua-dong-hero.jpg` | [932346](https://pixabay.com/photos/christmas-wallpaper-feet-socks-932346/) | tookapic |
 | `an-uong-mua-tiec-cuoi-nam-hero.jpg` | [1206687](https://pixabay.com/photos/skewers-food-party-chunks-1206687/) | TheUjulala |
+| `kiet-suc-vi-cong-viec-hero.jpg` | [1064658](https://pixabay.com/photos/young-woman-computer-work-fatigue-1064658/) | Concord90 |
