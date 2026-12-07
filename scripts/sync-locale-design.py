@@ -124,7 +124,7 @@ for lang,i in [('en',1),('ja',2)]:
   s=re.sub(r'<footer\b[^>]*>.*?</footer>',str(f),s,count=1,flags=re.S)
   out=BeautifulSoup(s,'html.parser');assets(out)
   for anchor in out.select('a[href]'):
-   for key,destination in {'academy':'hoc-vien.html','community':'cong-dong.html','app':'app.html','about':'ve-hope.html'}.items():
+   for key,destination in {'community':'cong-dong.html','app':'app.html','about':'ve-hope.html'}.items():
     if anchor['href']=='/'+lang+'/coming-soon.html?p='+key:anchor['href']='/'+lang+'/'+destination
    if anchor['href']=='https://app.ikihealing.com/landing':anchor['href']='/'+lang+'/app.html'
   if out.body:out.body['class']=out.body.get('class',[])+(['localized-legacy'] if 'localized-legacy' not in out.body.get('class',[]) else [])
@@ -136,7 +136,7 @@ for lang,i in [('en',1),('ja',2)]:
   if out.body:
    body_tag=str(out.body).split('>',1)[0]+'>'
    s=re.sub(r'<body\b[^>]*>',lambda _:body_tag,s,count=1)
-  for key,destination in {'academy':'hoc-vien.html','community':'cong-dong.html','app':'app.html','about':'ve-hope.html'}.items():
+  for key,destination in {'community':'cong-dong.html','app':'app.html','about':'ve-hope.html'}.items():
    s=s.replace('/'+lang+'/coming-soon.html?p='+key,'/'+lang+'/'+destination)
   s=s.replace('https://app.ikihealing.com/landing','/'+lang+'/app.html')
   path.write_text(s);changed.append(str(path.relative_to(ROOT)))

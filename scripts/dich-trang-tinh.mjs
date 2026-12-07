@@ -109,7 +109,7 @@ function soiTuCam(text) {
 }
 
 /* ---------- Tên riêng được phép còn tiếng Việt sau khi dịch ---------- */
-const TEN_RIENG = /CÔNG TY CỔ PHẦN TMDV HOPE|Công ty Cổ phần TMDV HOPE|Quang Trung|Hải Dương|Hải Phòng|Việt Nam|Tuệ Minh|Thanh Hương|Đồng Văn|Hà Giang|Học Viện|Cộng đồng|Sản phẩm|Ứng dụng|Trang chủ|Về HOPE CORP|Nghị định|Thông tư|Luật|Bộ Công Thương|Sở Tài chính|Phòng Đăng ký kinh doanh|Zalo|Tiếng Việt|IKIHEALING|HOPE|đ\b|₫/g;
+const TEN_RIENG = /CÔNG TY CỔ PHẦN TMDV HOPE|Công ty Cổ phần TMDV HOPE|Quang Trung|Hải Dương|Hải Phòng|Việt Nam|Tuệ Minh|Thanh Hương|Đồng Văn|Hà Giang|Cộng đồng|Sản phẩm|Ứng dụng|Trang chủ|Về HOPE CORP|Nghị định|Thông tư|Luật|Bộ Công Thương|Sở Tài chính|Phòng Đăng ký kinh doanh|Zalo|Tiếng Việt|IKIHEALING|HOPE|đ\b|₫/g;
 
 /**
  * Phân biệt CÂU tiếng Việt còn sót (lỗi thật, phải chặn) với TÊN RIÊNG tiếng Việt nằm trong câu
@@ -172,10 +172,6 @@ Tone: clear and respectful, second person. ${NGON === "ja" ? "Use です・ま�
  */
 const CHU_CO_DINH = [
   { vi: "Chào bạn, IKIHEALING có thể hỗ trợ gì cho bạn?", en: "Hello, how can IKIHEALING help you?", ja: "こんにちは。IKIHEALINGがお手伝いできることはありますか。" },
-  // Tên Học Viện: lấy đúng chữ đã duyệt trong chân trang chuẩn (scripts/sync-footer.py COPY[1]),
-  // nếu không menu ghi "Academy" mà thân bài ghi "Học Viện" — lệch ngay trong một trang.
-  { vi: "Học Viện IKIHEALING", en: "IKIHEALING Academy", ja: "IKIHEALINGアカデミー" },
-  { vi: "Học Viện", en: "IKIHEALING Academy", ja: "IKIHEALINGアカデミー" },
 ];
 
 async function dichMot(ten, nhac = () => {}) {
