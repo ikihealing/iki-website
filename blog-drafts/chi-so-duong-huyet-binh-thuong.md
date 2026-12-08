@@ -263,3 +263,4 @@ Một lần đo không đủ để chẩn đoán. Số đo thay đổi theo bữ
 - MedlinePlus: Blood glucose test (nhịn ăn 8 giờ, yếu tố ảnh hưởng kết quả): [medlineplus.gov](https://medlineplus.gov/lab-tests/blood-glucose-test/)
 - MedlinePlus: Low blood sugar (ngưỡng và dấu hiệu hạ đường huyết): [medlineplus.gov](https://medlineplus.gov/ency/article/000386.htm)
 - MSD Manuals (bản tiếng Việt): Tiêu chuẩn chẩn đoán đái tháo đường và rối loạn điều hòa glucose: [msdmanuals.com](https://www.msdmanuals.com/vi/professional/multimedia/table/tiêu-chuẩn-chẩn-đoán-đái-tháo-đường-và-rối-loạn-điều-hòa-glucose)
+

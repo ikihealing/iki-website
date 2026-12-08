@@ -250,7 +250,7 @@ Một bát canh rau, canh bí, canh cá nấu thanh vị, cùng một đĩa rau 
 
 ### Trái cây thay đồ ngọt, trà thảo mộc thay nước ngọt
 
-Giữa buổi, một quả cam, vài miếng đu đủ, một quả táo là đủ cho cơn thèm ngọt. Với đồ uống ban ngày, chị có thể thay nước ngọt, trà sữa bằng một ấm [Trà Tuệ Minh](https://tra.ikihealing.com) không đường, pha nhạt và uống ấm.
+Giữa buổi, một quả cam, vài miếng đu đủ, một quả táo là đủ cho cơn thèm ngọt. Với đồ uống ban ngày, chị có thể thay nước ngọt, trà sữa bằng một ấm trà thảo mộc túi lọc không đường, pha nhạt và uống ấm.
 
 ### Uống đủ nước
 
