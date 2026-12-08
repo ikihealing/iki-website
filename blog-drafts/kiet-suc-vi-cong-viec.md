@@ -232,7 +232,7 @@ Khi đã ngủ ổn hơn một chút, chị chuyển sang bữa ăn. Mục tiêu
 - **Mỗi bữa có một phần đạm.** Cá, đậu phụ, trứng, các loại đậu. Với những sáng quá vội, một cốc đồ uống từ [đạm thực vật](https://trueveganprotein.com) pha cùng nước ấm hoặc sữa hạt là cách gọn để bữa sáng không bị bỏ trống.
 - **Ăn trưa rời màn hình.** Chỉ 15 phút ngồi ăn thật sự, không email, đã là một khoảng nghỉ cho đầu óc.
 - **Chuẩn bị một bữa phụ buổi chiều** như trái cây, một nắm hạt, sữa chua, để không bị cơn thèm ngọt kéo đi lúc bốn giờ.
-- **Uống đủ nước**, đặt chai nước trên bàn làm việc. Đồ uống ban ngày có thể thay trà sữa, nước ngọt bằng một ấm [Trà Tuệ Minh](https://tra.ikihealing.com) không đường, pha nhạt.
+- **Uống đủ nước**, đặt chai nước trên bàn làm việc. Đồ uống ban ngày có thể thay trà sữa, nước ngọt bằng một ấm trà thảo mộc túi lọc không đường, pha nhạt.
 
 Muốn tìm hiểu kỹ hơn về những nhóm thực phẩm hợp với giai đoạn nhiều áp lực, chị có thể đọc bài [ăn gì để giảm căng thẳng](https://ikihealing.com/blog/an-gi-de-giam-cang-thang-lo-au.html).
 
