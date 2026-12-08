@@ -4618,28 +4618,52 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ikihealing.com/blog/chi-so-duong-huyet-binh-thuong.html</loc>
+    <loc>https://ikihealing.com/blog/dai-tao-ban-thao-trong-can-bep.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/TMhgfRY6Z6U/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Bản thảo trong căn bếp | Tập 1: Đại táo – Quả đỏ nhỏ nằm trong tủ bếp suốt hai nghìn năm</video:title>
+      <video:description>Đại táo là quả táo đỏ khô quen thuộc trong bếp Việt. Xem sách cổ chép gì về vị này, cách chọn mua, bảo quản và hai món nấu đơn giản tại nhà.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/TMhgfRY6Z6U</video:player_loc>
+      <video:duration>208</video:duration>
+      <video:publication_date>2026-12-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
   </url>
   <url>
-    <loc>https://ikihealing.com/blog/isomalt-la-gi.html</loc>
+    <loc>https://ikihealing.com/blog/son-duoc-ban-thao-trong-can-bep.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/1m5HtkAEXbk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Bản thảo trong căn bếp | Tập 2: Sơn dược – Một củ, nhiều cái tên</video:title>
+      <video:description>Sơn dược là củ mài, hay hoài sơn. Vì sao một củ có nhiều tên, sách cổ chép gì, cách gọt, nấu canh hầm xương và cháo củ mài an toàn trong căn bếp nhà bạn.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/1m5HtkAEXbk</video:player_loc>
+      <video:duration>190</video:duration>
+      <video:publication_date>2026-12-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
   </url>
   <url>
-    <loc>https://ikihealing.com/blog/nguoi-tieu-duong-nen-an-gi.html</loc>
+    <loc>https://ikihealing.com/blog/y-di-nhan-ban-thao-trong-can-bep.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ikihealing.com/blog/tieu-duong-thai-ky-la-gi.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/2SoRqBv9w2E/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Bản thảo trong căn bếp | Tập 3: Ý dĩ nhân – Hạt bo bo, vì sao phải ngâm trước khi nấu?</video:title>
+      <video:description>Ý dĩ nhân là nhân hạt bo bo trong nồi chè. Xem sách cổ chép gì, vì sao hạt cần ngâm, cách phân biệt với bo bo thời bao cấp và hai món nấu dễ làm tại nhà.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2SoRqBv9w2E</video:player_loc>
+      <video:duration>200</video:duration>
+      <video:publication_date>2026-12-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
   </url>
   <url>
     <loc>https://ikihealing.com/blog/an-toi-muon-co-sao-khong.html</loc>
@@ -4670,6 +4694,12 @@
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
+  </url>
+  <url>
+    <loc>https://ikihealing.com/blog/chi-so-duong-huyet-binh-thuong.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ikihealing.com/blog/chon-tra-thao-moc-viet-nam.html</loc>
@@ -4714,6 +4744,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ikihealing.com/blog/isomalt-la-gi.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ikihealing.com/blog/nghi-thuc-tra-toi-15-phut.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -4735,7 +4771,19 @@
     </video:video>
   </url>
   <url>
+    <loc>https://ikihealing.com/blog/nguoi-tieu-duong-nen-an-gi.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ikihealing.com/blog/tat-ca-bai-viet.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ikihealing.com/blog/tieu-duong-thai-ky-la-gi.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -4775,6 +4823,12 @@
   </url>
   <url>
     <loc>https://ikihealing.com/tai-lieu/an-uong-can-bang-am-duong.html</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ikihealing.com/tai-lieu/so-tay-vi-trong-can-bep.html</loc>
     <lastmod>2026-07-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
