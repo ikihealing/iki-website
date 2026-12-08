@@ -498,3 +498,7 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `an-uong-mua-tiec-cuoi-nam-hero.jpg` | [1206687](https://pixabay.com/photos/skewers-food-party-chunks-1206687/) | TheUjulala |
 | `kiet-suc-vi-cong-viec-hero.jpg` | [1064658](https://pixabay.com/photos/young-woman-computer-work-fatigue-1064658/) | Concord90 |
 | `phu-nu-nen-kham-suc-khoe-tong-quat-nhung-gi-hero.jpg` | [5591782](https://pixabay.com/photos/doctor-nurse-prescription-health-5591782/) | Xperia6 |
+| `tieu-duong-thai-ky-la-gi-hero.jpg` | [5857744](https://pixabay.com/photos/woman-pregnant-pregnancy-mom-5857744/) | Cparks |
+| `chi-so-duong-huyet-binh-thuong-hero.jpg` | [5977173](https://pixabay.com/photos/glucometer-technology-device-5977173/) | liberatori |
+| `nguoi-tieu-duong-nen-an-gi-hero.jpg` | [1603608](https://pixabay.com/photos/salad-fresh-food-diet-health-1603608/) | RitaE |
+| `isomalt-la-gi-hero.jpg` | [2510536](https://pixabay.com/photos/sugar-granulated-sugar-sugar-cubes-2510536/) | Bru-nO |
