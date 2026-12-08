@@ -702,7 +702,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </div>
 <div class="wrap"><div class="pdp-more" id="pdpMore"></div></div>
-<div class="wrap"><p class="disc">食品サプリメントであり、医薬品ではなく、医薬品の代替とはなりません。画像および説明は製品紹介を目的としています。</p></div>
+<div class="wrap"><p class="disc"><span id="pdpSupplementDisclaimer" hidden>食品サプリメントであり、医薬品ではなく、医薬品の代替とはなりません。</span>画像および説明は製品紹介を目的としています。</p></div>
 </div>
 <!-- CHECKOUT -->
 <div class="view" id="checkout">
@@ -895,6 +895,7 @@ function go(v){
 }
 // ==== product detail ====
 function openDetail(p){
+  document.getElementById('pdpSupplementDisclaimer').hidden=!/^true vegan protein pro\b/i.test(p.n);
   document.getElementById('pdpCrumb').textContent=p.n;
   document.getElementById('pdpKicker').textContent=(p.certs&&p.certs[0])||'IKIHEALING';
   document.getElementById('pdpTitle').textContent=p.n;
