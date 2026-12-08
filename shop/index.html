@@ -725,7 +725,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
   <div class="wrap"><div class="pdp-more" id="pdpMore"></div></div>
-  <div class="wrap"><p class="disc">Thực phẩm bổ sung, không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh. Hình ảnh và mô tả mang tính minh hoạ sản phẩm.</p></div>
+  <div class="wrap"><p class="disc"><span id="pdpSupplementDisclaimer" hidden>Thực phẩm bổ sung, không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh. </span>Hình ảnh và mô tả mang tính minh hoạ sản phẩm.</p></div>
 </div>
 
 
@@ -923,6 +923,7 @@ function go(v){
 }
 // ==== product detail ====
 function openDetail(p){
+  document.getElementById('pdpSupplementDisclaimer').hidden=!/^true vegan protein pro\b/i.test(p.n);
   document.getElementById('pdpCrumb').textContent=p.n;
   document.getElementById('pdpKicker').textContent=(p.certs&&p.certs[0])||'IKIHEALING';
   document.getElementById('pdpTitle').textContent=p.n;
