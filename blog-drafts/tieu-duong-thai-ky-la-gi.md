@@ -242,3 +242,4 @@ Có chẩn đoán này không làm chị kém đi trong vai trò người mẹ. 
 - WHO: Diabetes fact sheet (định nghĩa tiểu đường thai kỳ, nguy cơ tiểu đường típ 2 về sau): [who.int](https://www.who.int/news-room/fact-sheets/detail/diabetes)
 - WHO: Diagnostic criteria and classification of hyperglycaemia first detected in pregnancy (2013): [who.int](https://www.who.int/publications/i/item/WHO-NMH-MND-13.2)
 - American Academy of Family Physicians: Screening, Diagnosis, and Management of Gestational Diabetes Mellitus (2015; yếu tố nguy cơ, biến chứng, mục tiêu đường huyết, thuốc và insulin, sàng lọc sau sinh): [aafp.org](https://www.aafp.org/pubs/afp/issues/2015/0401/p460.html)
+

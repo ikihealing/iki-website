@@ -277,3 +277,4 @@ Anh chị có thể thử một trong ba ngày thực đơn trên, ghi lại ch�
 - Qian F. và cộng sự: Association between plant-based dietary patterns and risk of type 2 diabetes: a systematic review and meta-analysis, JAMA Internal Medicine, 2019: [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31329220/)
 - VnExpress: Ăn gì để phòng bệnh tiểu đường (lời Phó Viện trưởng Viện Dinh dưỡng Quốc gia): [vnexpress.net](https://vnexpress.net/an-gi-de-phong-benh-tieu-duong-2876579.html)
 - Nhãn sản phẩm TRUE VEGAN PROTEIN PRO (bảng dinh dưỡng, thành phần), Công ty CP TMDV HOPE, 2026.
+

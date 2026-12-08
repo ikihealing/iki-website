@@ -178,3 +178,4 @@ Nếu anh chị muốn biết nên ưu tiên nhóm chất nào trong bữa ăn c
 - Commission Delegated Regulation (EU) 2021/1175 (mốc 20 g polyol mỗi ngày cho thực phẩm rắn): [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2021/1175/oj/eng)
 - Bộ Y tế — Thông tư 24/2019/TT-BYT về quản lý và sử dụng phụ gia thực phẩm: [english.luatvietnam.vn](https://english.luatvietnam.vn/y-te/circular-24-2019-tt-byt-prescribing-the-management-and-use-of-food-additives-176882-d1.html)
 - Tổng quan về ngưỡng nhuận tràng của sorbitol, maltitol, xylitol (bảng tổng hợp): [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC9261844)
+
