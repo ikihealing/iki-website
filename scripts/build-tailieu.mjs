@@ -69,6 +69,20 @@ const DOCS = [
       "8 món dễ nấu tại nhà và thực đơn mẫu 3 ngày",
     ],
   },
+  {
+    // Quà của chuỗi video "Bản thảo trong căn bếp" (08/12/2026), cùng cổng ebook-lead, khoá khớp SACH ở ops-hub.
+    slug: "so-tay-vi-trong-can-bep",
+    title: "Sổ tay vị trong căn bếp",
+    tag: "Sổ tay quà tặng · PDF miễn phí",
+    desc: "30 vị quen thuộc trong bếp Việt, kể theo cách người xưa xếp tính vị trong Thần Nông Bản Thảo Kinh: mỗi vị kèm cách dùng hằng ngày và một món dễ nấu. Do IKIHEALING biên soạn.",
+    file: "/ebook/so-tay-vi-trong-can-bep.pdf",
+    ebook: "sotaybep",
+    benefits: [
+      "Cách đọc tính vị: hàn, lương, bình, ôn, nhiệt",
+      "30 vị từ đại táo, quế, gừng đến hạt sen, kỷ tử",
+      "Mỗi vị một món dễ nấu cho bữa cơm nhà",
+    ],
+  },
 ];
 
 function head(title, desc, canonical) {

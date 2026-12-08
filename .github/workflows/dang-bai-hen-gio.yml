@@ -1,0 +1,52 @@
+name: Mở bài blog hẹn giờ
+
+# Chuỗi "Bản thảo trong căn bếp" (08/12/2026): mỗi trưa mở bài có ngày tới hạn trong blog-hen-gio/,
+# chỉ khi video của tập đã công khai (video mở 11h30 giờ VN). Push bằng GITHUB_TOKEN không kích build-blog,
+# nên workflow này tự dựng đúng những bài vừa mở, cùng các bước kiểm như build-blog.
+on:
+  schedule:
+    - cron: "20 5 * * *"   # 12h20 giờ VN
+    - cron: "20 9 * * *"   # 16h20 giờ VN, lượt bù nếu video công khai trễ
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-blog
+  cancel-in-progress: false
+
+jobs:
+  mo-bai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Chuyển bài tới hạn sang blog-drafts
+        id: mo
+        run: |
+          node scripts/dang-bai-hen-gio.mjs > /tmp/mo.txt
+          cat /tmp/mo.txt
+          echo "so=$(grep -c . /tmp/mo.txt || true)" >> "$GITHUB_OUTPUT"
+      - name: Dựng bài vừa mở
+        if: steps.mo.outputs.so != '0'
+        run: |
+          mapfile -t drafts < /tmp/mo.txt
+          node scripts/build-article.mjs "${drafts[@]}"
+          node scripts/build-tailieu.mjs
+          python3 scripts/sync-footer.py
+          node scripts/sync-brand-positioning.mjs
+          node scripts/cum-chu-de.mjs
+          node scripts/chan-tue-minh.mjs
+          node scripts/kiem-luat-web.mjs
+      - name: Commit
+        if: steps.mo.outputs.so != '0'
+        run: |
+          git config user.name "hope-blog-bot"
+          git config user.email "bot@hopecorp.vn"
+          git add blog blog-drafts blog-hen-gio video-index.json sitemap.xml llms.txt tai-lieu
+          git commit -m "blog: mở bài hẹn giờ Bản thảo trong căn bếp [skip ci]"
+          git pull --rebase
+          git push
