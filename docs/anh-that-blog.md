@@ -502,3 +502,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `chi-so-duong-huyet-binh-thuong-hero.jpg` | [5977173](https://pixabay.com/photos/glucometer-technology-device-5977173/) | liberatori |
 | `nguoi-tieu-duong-nen-an-gi-hero.jpg` | [1603608](https://pixabay.com/photos/salad-fresh-food-diet-health-1603608/) | RitaE |
 | `isomalt-la-gi-hero.jpg` | [2510536](https://pixabay.com/photos/sugar-granulated-sugar-sugar-cubes-2510536/) | Bru-nO |
+| `qua-tet-cho-bo-me-lon-tuoi-hero.jpg` | [4669449](https://pixabay.com/photos/christmas-background-4669449/) | ua_Bob_Dmyt_ua |
