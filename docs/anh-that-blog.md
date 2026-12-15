@@ -506,3 +506,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `doi-bung-de-cau-gat-hero.jpg` | [15687](https://pixabay.com/photos/apple-bite-diet-eat-face-female-15687/) | PublicDomainPictures |
 | `da-tay-kho-nut-ne-mua-dong-hero.jpg` | [6886590](https://pixabay.com/photos/self-care-morning-routine-activity-6886590/) | IqbalStock |
 | `ganh-nang-tinh-than-cua-phu-nu-hero.jpg` | [865110](https://pixabay.com/photos/female-diary-journal-write-865110/) | picjumbo_com |
+| `mua-dong-hay-buon-ngu-hero.jpg` | [7772958](https://pixabay.com/photos/relaxed-woman-bedroom-resting-7772958/) | 18531141 |
