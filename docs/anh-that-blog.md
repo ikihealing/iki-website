@@ -509,3 +509,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `mua-dong-hay-buon-ngu-hero.jpg` | [7772958](https://pixabay.com/photos/relaxed-woman-bedroom-resting-7772958/) | 18531141 |
 | `muc-tieu-suc-khoe-nam-moi-cho-phu-nu-hero.jpg` | [7292232](https://pixabay.com/photos/writing-woman-phone-desk-work-7292232/) | yousafbhutta |
 | `mua-dong-luoi-van-dong-hero.jpg` | [2605348](https://pixabay.com/photos/people-girl-alone-exercising-2605348/) | StockSnap |
+| `an-lau-nhieu-co-tot-khong-hero.jpg` | [4147335](https://pixabay.com/photos/korean-tofu-pot-bob-dining-cooking-4147335/) | m2522 |
