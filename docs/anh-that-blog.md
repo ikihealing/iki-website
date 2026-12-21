@@ -512,3 +512,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `an-lau-nhieu-co-tot-khong-hero.jpg` | [4147335](https://pixabay.com/photos/korean-tofu-pot-bob-dining-cooking-4147335/) | m2522 |
 | `ngu-may-suoi-co-hai-khong-hero.jpg` | [10609803](https://pixabay.com/photos/book-window-mug-coffee-drink-cosy-10609803/) | VIMAG |
 | `di-tat-khi-ngu-co-tot-khong-hero.jpg` | [7030588](https://pixabay.com/photos/bed-beverage-biscuit-drink-book-7030588/) | elenaros |
+| `an-mut-tet-nhieu-co-tot-khong-hero.jpg` | [2110966](https://pixabay.com/photos/sweetness-dried-fruit-food-2110966/) | ArmbrustAnna |
