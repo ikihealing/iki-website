@@ -223,7 +223,7 @@ Khi đã quen nhịp, chị có thể ghi lại bữa sáng mỗi ngày để t�
 
 ## Mua ở đâu và giá bao nhiêu
 
-True Vegan Protein Pro đóng hộp 22 gói, mỗi gói 22 g. Giá niêm yết là 699.000 đồng một hộp, kèm quà tặng theo chương trình đang chạy đến hết 31/12/2026. Theo khuyến nghị 3 gói mỗi ngày trên nhãn, một hộp dùng được khoảng một tuần; nếu chị mới dùng một gói mỗi sáng thì một hộp dùng được lâu hơn. Bài [một hộp True Vegan Protein Pro dùng được bao lâu](mot-hop-true-vegan-protein-pro-dung-duoc-bao-lau.html) có cách tính chi tiết theo số người dùng trong nhà.
+True Vegan Protein Pro đóng hộp 22 gói, mỗi gói 22 g. Giá niêm yết là 699.000 đồng một hộp, kèm quà tặng theo chương trình đang chạy đến hết 31/12/2026. Mỗi ngày dùng một gói thì một hộp 22 gói dùng được 22 ngày. Bài [một hộp True Vegan Protein Pro dùng được bao lâu](mot-hop-true-vegan-protein-pro-dung-duoc-bao-lau.html) có cách tính chi tiết theo số người dùng trong nhà.
 
 Chị có thể xem thông tin sản phẩm tại trang [True Vegan Protein Pro](https://trueveganprotein.com) hoặc gọi hotline 098 793 1551 để được tư vấn. Trước khi chốt đơn, bên tư vấn sẽ báo giá cuối cùng, phí giao hàng và quà tặng đi kèm để chị nắm rõ.
 
