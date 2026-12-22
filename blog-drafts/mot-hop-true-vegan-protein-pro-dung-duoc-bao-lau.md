@@ -11,15 +11,15 @@
   "author": "Đội ngũ Health Coach IKIHEALING",
   "hero_local": "assets/blog/mot-hop-true-vegan-protein-pro-dung-duoc-bao-lau-hero.jpg",
   "hero_alt": "Hộp TRUE VEGAN PROTEIN PRO 22 gói của IKIHEALING",
-  "answer": "Một hộp TRUE VEGAN PROTEIN PRO gồm 22 gói x 22 g, dùng được khoảng một tuần theo khuyến nghị 3 gói mỗi ngày trên nhãn. Anh chị có thể tính số hộp theo số người và thời gian sử dụng dự kiến. IKIHEALING có quà tặng kèm theo từng chương trình, hỗ trợ giao hàng tận nơi và kiểm hàng trước khi thanh toán. Đội ngũ chăm sóc khách hàng luôn sẵn sàng tư vấn và hỗ trợ anh chị.",
+  "answer": "Một hộp TRUE VEGAN PROTEIN PRO gồm 22 gói x 22 g, dùng được 22 ngày nếu mỗi ngày dùng 1 gói. Anh chị có thể tính số hộp theo số người và thời gian sử dụng dự kiến. IKIHEALING có quà tặng kèm theo từng chương trình, hỗ trợ giao hàng tận nơi và kiểm hàng trước khi thanh toán. Đội ngũ chăm sóc khách hàng luôn sẵn sàng tư vấn và hỗ trợ anh chị.",
   "faq": [
     {
       "q": "Một hộp TRUE VEGAN PROTEIN PRO dùng được bao nhiêu ngày?",
-      "a": "Theo khuyến nghị 3 gói mỗi ngày trên nhãn, một hộp 22 gói dùng được 7 ngày và còn 1 gói."
+      "a": "Mỗi ngày dùng 1 gói thì một hộp 22 gói dùng được 22 ngày."
     },
     {
       "q": "Hai người sử dụng trong một tháng cần bao nhiêu hộp?",
-      "a": "Với 2 người cùng sử dụng 3 gói/người/ngày trong 30 ngày, anh chị cần chuẩn bị 9 hộp."
+      "a": "Với 2 người, mỗi người 1 gói mỗi ngày trong 30 ngày, anh chị cần chuẩn bị 3 hộp."
     },
     {
       "q": "Mua TRUE VEGAN PROTEIN PRO có được tặng quà không?",
@@ -67,32 +67,32 @@ IKIHEALING sẽ cùng anh chị tính toán thật đơn giản để việc b�
 
 Mỗi hộp TRUE VEGAN PROTEIN PRO gồm 22 gói, mỗi gói có khối lượng 22 g, cung cấp khoảng 6,6 g đạm. Sản phẩm được đóng thành từng gói riêng, thuận tiện để anh chị sử dụng và theo dõi số lượng mỗi ngày.
 
-Theo khuyến nghị trên nhãn, anh chị sử dụng 3 gói mỗi ngày.
+Anh chị sử dụng mỗi ngày 1 gói.
 
 Như vậy:
 
-- Một ngày sử dụng 3 gói.
-- Bảy ngày sử dụng 21 gói.
-- Sau bảy ngày, hộp còn 1 gói.
+- Một ngày sử dụng 1 gói.
+- Bảy ngày sử dụng 7 gói.
+- Một hộp 22 gói dùng được 22 ngày.
 
-Một hộp TRUE VEGAN PROTEIN PRO dùng được khoảng một tuần theo khuyến nghị trên nhãn.
+Một hộp TRUE VEGAN PROTEIN PRO dùng được 22 ngày khi mỗi ngày dùng 1 gói.
 
-Anh chị có thể lấy mốc một tuần để chủ động chuẩn bị số hộp phù hợp với nhu cầu sử dụng của mình và gia đình.
+Anh chị có thể lấy mốc 22 ngày để chủ động chuẩn bị số hộp phù hợp với nhu cầu sử dụng của mình và gia đình.
 
 ## Chuẩn bị bao nhiêu hộp để cả nhà sử dụng đều đặn?
 
 Khi đã lựa chọn bổ sung đạm thực vật vào thói quen dinh dưỡng hằng ngày, anh chị có thể chuẩn bị lượng sản phẩm phù hợp với số người sử dụng.
 
-IKIHEALING gợi ý cách tính theo khuyến nghị 3 gói/người/ngày trên nhãn:
+IKIHEALING gợi ý cách tính theo mỗi người 1 gói mỗi ngày:
 
-- 1 người dùng trong 7 ngày: chuẩn bị 1 hộp.
-- 1 người dùng trong 14 ngày: chuẩn bị 2 hộp.
-- 1 người dùng trong 30 ngày: chuẩn bị 5 hộp.
-- 2 người dùng trong 7 ngày: chuẩn bị 2 hộp.
-- 2 người dùng trong 30 ngày: chuẩn bị 9 hộp.
-- 3 người dùng trong 30 ngày: chuẩn bị 13 hộp.
+- 1 người dùng trong 22 ngày: chuẩn bị 1 hộp.
+- 1 người dùng trong 44 ngày: chuẩn bị 2 hộp.
+- 1 người dùng trong 30 ngày: chuẩn bị 2 hộp.
+- 2 người dùng trong 22 ngày: chuẩn bị 2 hộp.
+- 2 người dùng trong 30 ngày: chuẩn bị 3 hộp.
+- 3 người dùng trong 30 ngày: chuẩn bị 5 hộp.
 
-Anh chị cũng có thể tự tính bằng cách lấy số người nhân với số ngày dự kiến sử dụng, sau đó nhân với 3 và chia cho 22. Làm tròn lên số hộp nguyên là có thể biết lượng cần chuẩn bị.
+Anh chị cũng có thể tự tính bằng cách lấy số người nhân với số ngày dự kiến sử dụng, sau đó chia cho 22. Làm tròn lên số hộp nguyên là có thể biết lượng cần chuẩn bị.
 
 Một mẹo nhỏ là anh chị có thể kiểm tra số gói còn lại vào cuối mỗi tuần để chủ động đặt thêm cho những ngày tiếp theo.
 
@@ -111,7 +111,7 @@ TRUE VEGAN PROTEIN PRO là thực phẩm bổ sung dạng bột đạm thực v�
 
 Với quy cách đóng gói riêng, anh chị dễ dàng chuẩn bị đủ số gói cần sử dụng trong ngày.
 
-Mình khuyến khích anh chị duy trì thói quen sử dụng đều đặn theo khuyến nghị 3 gói mỗi ngày trên nhãn, kết hợp với chế độ ăn uống đa dạng và cân đối.
+Mình khuyến khích anh chị duy trì thói quen sử dụng đều đặn mỗi ngày 1 gói, kết hợp với chế độ ăn uống đa dạng và cân đối.
 
 ## Thêm niềm vui với những món quà từ IKIHEALING
 
