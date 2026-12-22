@@ -24,6 +24,9 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { header, footer } from "./build-structure.mjs";
 
+// Khối mời khách liên hệ tư vấn viên để nhận thêm ưu đãi (CEO 22/12/2026).
+const MOI_UU_DAI = `<section class="ud-sale"><style>.ud-sale{margin:20px 0;padding:18px 20px;border:1px solid #cfe0d6;border-radius:8px;background:#f3f8f5;color:#16332a}.ud-sale b{display:block;font-size:18px;line-height:1.35;color:#0b4a3a}.ud-sale p{margin:4px 0 14px;font-size:15px;line-height:1.5}.ud-sale div{display:flex;flex-wrap:wrap;gap:10px}.ud-sale a{flex:1 1 190px;box-sizing:border-box;min-height:48px;padding:12px 16px;border:1.5px solid #0b4a3a;border-radius:6px;font-size:15px;font-weight:600;line-height:1.4;text-align:center;text-decoration:none;color:#0b4a3a;background:#fff}.ud-sale a:first-child{background:#0b4a3a;color:#fff}</style><b>Nhận thêm nhiều chương trình ưu đãi</b><p>Nhắn Zalo hoặc gọi tư vấn viên IKIHEALING để biết các chương trình đang có.</p><div><a href="https://zalo.me/0987931551" target="_blank" rel="noopener">Nhắn Zalo nhận ưu đãi</a><a href="tel:0987931551">Gọi 098 793 1551</a></div></section>`;
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const SITE = "https://ikihealing.com";
@@ -229,14 +232,14 @@ ${header()}
           ${datTruoc ? `<span class="sp-dat-truoc">Sắp ra mắt · dự kiến về hàng ${esc(sp.ngayVe || "")}</span>` : ""}
           <p class="sp-mota">${esc(sp.moTa)}</p>
           ${an ? `<div class="sp-chua-ban">Sản phẩm này hiện <strong>chưa mở bán</strong> trên IKIHEALING. Trang được giữ lại để tra thông tin. Cần hỏi thêm, chị nhắn Zalo <a href="https://zalo.me/0987931551">098 793 1551</a>.</div>
-          <div class="sp-cta"><a class="sp-btn phu" href="../shop/">Xem sản phẩm đang bán</a></div>` : datTruoc ? `<div class="sp-cta">
+          <div class="sp-cta"><a class="sp-btn phu" href="../shop/">Xem sản phẩm đang bán</a></div>${MOI_UU_DAI}` : datTruoc ? `<div class="sp-cta">
             <a class="sp-btn chinh" href="../shop/?sp=${sp.slug}">${esc(sp.datTruocNut || "Đặt trước tại cửa hàng IKIHEALING")}</a>
             <a class="sp-btn phu" href="../quiz/">Làm bài đọc thể trạng miễn phí</a>
-          </div>
+          </div>${MOI_UU_DAI}
           <p style="font-size:.86rem;color:#667085;margin:6px 0 0">${esc(sp.datTruocChu || "")}</p>` : `<div class="sp-cta">
             ${sp.goiTuVan ? `<a class="sp-btn chinh" href="tel:${sp.goiTuVan}">Gọi tư vấn ${sp.goiTuVan.replace(/(\d{3})(\d{3})(\d{4})/, "$1 $2 $3")}</a>` : `<a class="sp-btn chinh" href="../shop/?sp=${sp.slug}">Xem trong cửa hàng</a>`}
             <a class="sp-btn phu" href="../quiz/">Làm bài đọc thể trạng miễn phí</a>
-          </div>
+          </div>${MOI_UU_DAI}
           <p style="font-size:.86rem;color:#667085;margin:6px 0 0">Giao hàng toàn quốc, nhận hàng trả tiền hoặc chuyển khoản trước.</p>`}
           ${sp.banMoi ? `<div class="sp-ban-moi">
             <strong>${esc(sp.banMoi.tieuDe)}</strong>
