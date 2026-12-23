@@ -63,6 +63,13 @@
     .tl-msg{color:#ffd7cf;font-size:.88rem;margin:10px 0 0;min-height:1em}
     .tl-ready .btn{display:inline-block;margin-bottom:10px}
     .tl-ready p{color:rgba(255,255,255,.85);font-size:.92rem;margin:0}
+    .tl-next{margin-top:22px;text-align:left;display:grid;gap:10px}
+    .tl-next-h{color:#fff;font-size:1rem}
+    .tl-next-card{display:block;padding:12px 14px;border-radius:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none}
+    .tl-next-card:hover{background:rgba(255,255,255,.16)}
+    .tl-next-card b{display:block;font-size:.95rem}
+    .tl-next-card small{display:block;color:rgba(255,255,255,.8);font-size:.84rem;line-height:1.45;margin-top:2px}
+    .tl-ready p.tl-next-note{font-size:.76rem;color:rgba(255,255,255,.6);margin-top:4px}
     .tl-note{max-width:640px;margin:0 auto 40px;padding:0 20px;color:#98a2b3;font-size:.82rem;text-align:center;line-height:1.5}
   </style>
 <script src="/assets/js/nguon.js" defer></script>
@@ -112,6 +119,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="dlReady" class="tl-ready" hidden>
       <a class="btn btn-primary" href="/ebook/an-uong-can-bang-am-duong.pdf" target="_blank" rel="noopener">Tải Ăn uống cân bằng Âm Dương →</a>
       <p>Cảm ơn bạn! Tài liệu đã sẵn sàng. IKIHEALING cũng sẽ gửi thêm vài gợi ý chăm sóc sức khoẻ nhỏ, dễ làm vào email của bạn trong những ngày tới.</p>
+      <div class="tl-next">
+        <b class="tl-next-h">Bước tiếp theo, nếu bạn muốn</b>
+        <a class="tl-next-card" href="/quiz/?s=tailieu-buoc-tiep"><b>Đo thể trạng 2 phút, miễn phí</b><small>13 câu hỏi ra 6 chỉ số thể trạng, kèm thực đơn 3 ngày soạn theo kết quả của bạn.</small></a>
+        <a class="tl-next-card" href="/app.html?s=tailieu-buoc-tiep"><b>Ứng dụng IKIHEALING</b><small>Chụp món ăn để xem bữa đã cân bằng chưa, ghi lại thói quen nhỏ mỗi ngày.</small></a>
+        <a class="tl-next-card" href="/shop/?sp=dam&amp;s=tailieu-buoc-tiep"><b>Thêm đạm thực vật cho bữa sáng bận rộn</b><small>Bột đạm True Vegan Protein Pro pha cùng sữa hạt hoặc sinh tố, hỗ trợ bổ sung đạm những hôm không kịp nấu.</small></a>
+        <a class="tl-next-card" href="/shop/?sp=tra-thanh-huong&amp;s=tailieu-buoc-tiep"><b>Một tách trà thảo mộc cho buổi tối</b><small>Trà Thanh Hương hương dịu, cho phút thư thả sau một ngày dài.</small></a>
+        <p class="tl-next-note">Sản phẩm IKIHEALING là thực phẩm bổ sung, không phải thuốc. IKIHEALING là thương hiệu của HOPE CORP.</p>
+      </div>
     </div>
   </div>
   <p class="tl-note">Nội dung mang tính chia sẻ kiến thức chăm sóc sức khoẻ chủ động, không nhằm chẩn đoán hay thay thế tư vấn y khoa.</p>
@@ -123,6 +138,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   var source=(EB?('ebook:'+EB):('tailieu:'+slug))+(s?(':'+s):'');
   var form=document.getElementById('dlForm'), ready=document.getElementById('dlReady'), msg=document.getElementById('dlMsg');
   function reveal(){ form.style.display='none'; ready.hidden=false; }
+  // Bước tiếp mang theo nguồn gốc (vd ?s=tl-thanhtam) sang quiz/app/shop để đo được nguồn nào ra đơn.
+  try{ var nhanBt='tailieu-'+slug+(s?'-'+s.replace(/[^a-z0-9-]/gi,'').slice(0,30):''); ready.querySelectorAll('.tl-next-card').forEach(function(a){ a.href=a.getAttribute('href').replace('tailieu-buoc-tiep',nhanBt); }); }catch(e){}
   function ikiDongY(box){box=(typeof box==='string')?document.querySelector(box):box;if(!box)return null;var vb=[],t=false;box.querySelectorAll('label').forEach(function(l){var c=l.querySelector('input[type=checkbox]');if(!c)return;if(c.id.indexOf('dyTin')===0)t=c.checked;vb.push((c.checked?'[x] ':'[ ] ')+(l.querySelector('span')||l).textContent.replace(/\s+/g,' ').trim());});var cs=box.querySelector('.iki-dy-coso');if(cs)vb.push('[x] '+cs.textContent.replace(/\s+/g,' ').trim());return {tinTuVan:t,vanBan:vb.join(' | '),phienBan:'v1-2026-09-04'};}
   if(!EB&&localStorage.getItem('iki_lead_ok')) reveal();
   form.addEventListener('submit',function(e){
