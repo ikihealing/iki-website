@@ -514,3 +514,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `di-tat-khi-ngu-co-tot-khong-hero.jpg` | [7030588](https://pixabay.com/photos/bed-beverage-biscuit-drink-book-7030588/) | elenaros |
 | `an-mut-tet-nhieu-co-tot-khong-hero.jpg` | [2110966](https://pixabay.com/photos/sweetness-dried-fruit-food-2110966/) | ArmbrustAnna |
 | `di-ngu-khi-toc-con-uot-co-sao-khong-hero.jpg` | [586185](https://pixabay.com/photos/woman-hair-drying-girl-female-586185/) | RyanMcGuire |
+| `phu-nu-chuan-bi-tet-the-nao-cho-do-met-hero.jpg` | [4214744](https://pixabay.com/photos/woman-young-girl-cup-enjoy-4214744/) | silviarita |
