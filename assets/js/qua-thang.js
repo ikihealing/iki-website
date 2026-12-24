@@ -3,8 +3,10 @@
 // Chữ quà cũ nằm sẵn trong trang; trong đợt thì thay cả câu. Ngoài đợt không làm gì.
 (function () {
   var TU = Date.parse('2026-12-26T00:00:00+07:00'), DEN = Date.parse('2027-02-01T00:00:00+07:00');
+  // CEO 24/12/2026: HOÃN combo này, chờ quà mới chị Tâm chốt. Có quà mới: sửa CHU rồi đặt HOAN = false.
+  var HOAN = true;
   var luc = Date.now();
-  if (luc < TU || luc >= DEN) return;
+  if (HOAN || luc < TU || luc >= DEN) return;
   var CHU = {
     vi: { cu: /bình lắc|cẩm nang thực đơn 21 ngày/i,
       thanh: 'Mua Đạm thực vật: <b>tặng bộ túi quà Tết và thiệp</b>, từ 2 hộp tặng thêm Trà Tuệ Minh. Đến hết 31/01/2027.',
