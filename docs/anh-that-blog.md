@@ -516,3 +516,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `di-ngu-khi-toc-con-uot-co-sao-khong-hero.jpg` | [586185](https://pixabay.com/photos/woman-hair-drying-girl-female-586185/) | RyanMcGuire |
 | `phu-nu-chuan-bi-tet-the-nao-cho-do-met-hero.jpg` | [4214744](https://pixabay.com/photos/woman-young-girl-cup-enjoy-4214744/) | silviarita |
 | `viet-nhat-ky-truoc-khi-ngu-hero.jpg` | [2850091](https://pixabay.com/photos/journal-write-blank-pages-notes-2850091/) | 6689062 |
+| `cach-hit-tho-de-de-ngu-hero.jpg` | [3888443](https://pixabay.com/photos/sleep-bed-quiet-dreams-dream-3888443/) | tmeier1964 |
