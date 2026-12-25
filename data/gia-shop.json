@@ -5,7 +5,7 @@
   "gia": {
     "true-vegan-protein": 699000,
     "tra-thanh-huong": 226000,
-    "tra-tue-minh": 168000
+    "tra-tue-minh": 162000
   },
   "_ghiChu16_10": "Đạm đổi sang hộp 22 gói 699.000đ (CEO 16/10/2026, lib/gia-v4.ts niemYet). Hộp mới đang ẩn trên API tới khi deploy nên ghi tay một lần; khi API có hộp mới, cta-san-pham.mjs tự ghi lại."
 }
