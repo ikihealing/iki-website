@@ -518,3 +518,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `viet-nhat-ky-truoc-khi-ngu-hero.jpg` | [2850091](https://pixabay.com/photos/journal-write-blank-pages-notes-2850091/) | 6689062 |
 | `cach-hit-tho-de-de-ngu-hero.jpg` | [3888443](https://pixabay.com/photos/sleep-bed-quiet-dreams-dream-3888443/) | tmeier1964 |
 | `suy-nghi-nhieu-phai-lam-sao-hero.jpg` | [2594435](https://pixabay.com/photos/people-woman-girl-thinking-alone-2594435/) | StockSnap |
+| `dua-muoi-bao-lau-thi-an-duoc-hero.jpg` | [1520638](https://pixabay.com/photos/pickled-cucumbers-homemade-preserves-1520638/) | AS_Photography |
