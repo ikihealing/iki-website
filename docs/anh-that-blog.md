@@ -520,3 +520,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `suy-nghi-nhieu-phai-lam-sao-hero.jpg` | [2594435](https://pixabay.com/photos/people-woman-girl-thinking-alone-2594435/) | StockSnap |
 | `dua-muoi-bao-lau-thi-an-duoc-hero.jpg` | [1520638](https://pixabay.com/photos/pickled-cucumbers-homemade-preserves-1520638/) | AS_Photography |
 | `an-banh-chung-nhieu-co-tot-khong-hero.jpg` | [2922893](https://pixabay.com/photos/ball-ngay-tet-vietnam-2922893/) | Hoangnha90 |
+| `an-hat-dua-nhieu-co-tot-khong-hero.jpg` | [1846051](https://pixabay.com/photos/watermelon-melon-colorful-cool-cut-1846051/) | Pexels |
