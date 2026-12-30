@@ -521,3 +521,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `dua-muoi-bao-lau-thi-an-duoc-hero.jpg` | [1520638](https://pixabay.com/photos/pickled-cucumbers-homemade-preserves-1520638/) | AS_Photography |
 | `an-banh-chung-nhieu-co-tot-khong-hero.jpg` | [2922893](https://pixabay.com/photos/ball-ngay-tet-vietnam-2922893/) | Hoangnha90 |
 | `an-hat-dua-nhieu-co-tot-khong-hero.jpg` | [1846051](https://pixabay.com/photos/watermelon-melon-colorful-cool-cut-1846051/) | Pexels |
+| `an-xoi-gac-co-tot-khong-hero.jpg` | [1179898](https://pixabay.com/photos/fruit-pineapple-exotic-yummy-1179898/) | Peggy_Marco |
