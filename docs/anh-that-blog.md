@@ -523,3 +523,4 @@ Bài mới: chạy `node scripts/anh-that-hero.mjs <slug> "<từ khoá tiếng A
 | `an-hat-dua-nhieu-co-tot-khong-hero.jpg` | [1846051](https://pixabay.com/photos/watermelon-melon-colorful-cool-cut-1846051/) | Pexels |
 | `an-xoi-gac-co-tot-khong-hero.jpg` | [1179898](https://pixabay.com/photos/fruit-pineapple-exotic-yummy-1179898/) | Peggy_Marco |
 | `an-cu-kieu-co-tot-khong-hero.jpg` | [7394785](https://pixabay.com/photos/onion-vegetables-food-organic-7394785/) | IlonaBurschl |
+| `an-chao-buoi-sang-co-tot-khong-hero.jpg` | [328922](https://pixabay.com/photos/pumpkin-porridge-food-diet-328922/) | kkppwoshizhu |
